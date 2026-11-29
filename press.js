@@ -21,6 +21,12 @@ window.NIKAMMA_PRESS = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU19xQUFmVzNSRjlwS0RmS3VmX1BzaGVNbWFBQUZFcWRndktxd2pXWTJFVUtOQTZnY0hUd2lYN1RxWWZheDRjQ2wxa2w5QS1Ualctd1J5ZVpJa3VMN1pRN0FodW1Bd3E1dkVJY3pDY0RnbVNuelI1emFvZDJTbk9jV3dkRjhFc0dpRmkycW1jOF9TUFpYLV9ZUkdFVUpJTUJEQ28xMXBjV2dXX2FfWFR2TzBJMzRJaUNaUUpLR0xMRlAxV0w0SE5Qc1AyTW8tanBpaGtOT1FiLVlwaE3SAeABQVVfeXFMUGhWYnZGUHBnei1vdTRIT0w0NG9rT0FFdFd3Ujg2Wk9yTHg1SjN3MjVCMDl0aWFvM01ldEZNb2N3WTU4MWo2UkZRSmVPSXVCRkJsSHhSaTlaRWU5MGtkbGVWdzE5NjRnTnYzV0FqNFBtMC1ScXNWZGh3NFRZU2gtYVZvUzJPbDZveFIxR3RnWG1FeHBzN0NiWEJJSUVpZmwxcFJZbzhCM3QybC1WMlJMaG9wVWdtbGdLUjUzWGU0eFNZcnJ3YVNURVRoWEtFang2ZjBhVHA0SzF2OWk1VC1xd1o?oc=5"
     },
     {
+      "title": "Hulo - Hurting (Official Audio)",
+      "outlet": "YouTube",
+      "date": "2025-02-27",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zSm1RUXN1NFBpQnFxRU9wa3JuTEtXR0xGNV9qVllKWEYzYl9sSGhCeHIwYUxSelVmUmoxQnFSZ3V0ZXJOUjZna0dyTF9jVnUz?oc=5"
+    },
+    {
       "title": "\"Each show is a masterclass where I am the student, and the audience are the teachers\" - In Conversation With Aditya Hulo",
       "outlet": "The Indian Music Diaries",
       "date": "2025-01-17",
@@ -145,6 +151,12 @@ window.NIKAMMA_PRESS = {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQVJydEpBVU15UF9PRm5JYjl5cU5lM2Z4bXQtd1c0VHEtQmpQYzcwbG1LaGRLbTJCVzBia1NTTHdkbDJfVnhSUUgxTmxRRzZDZjZrY2U4cDdLbE9RZXhmeHZiZVZPZVVMbGN5X05POW92eGYwT0hVYVA5M2xEbUh4QnViUUtndV9lRUxaYndWODdEeV9nTkI1SzhvamlzcXF3SThSZkNQSUcxUVI2cDgzTG9pNE5NdGw2dzczUjFtdkpORkZKajRrWHE0MW9mUFhidE1mdQ?oc=5"
     },
     {
+      "title": "Exclusive First Listen: Begum Drops Its First Album In 5 Years With 'Are you ok?'",
+      "outlet": "thewildcity.com",
+      "date": "2022-03-10",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xFVDFpMGdsa3VnS1JqZHd0dF9KdU83bXdaQjI0SlYtSnVaeXdSYkxGaF9MQmVDLXczOGFrSERCS3lKWXp1VHJJRFBZWTB3UVN4QzZ5T0ZjVXZxVERyOUpvbnVBd0hYdEtnaHV1SGR6MXQ2akxlMFE0R0FhYk85NjZGaHFFMlFISnl6ZjMxR2R0S1ZZVTdWV2JnM0lpVktjRTR0RGFfeEprUUdlazhoT0RRZGcyRTA?oc=5"
+    },
+    {
       "title": "Alternative band Begum on its upcoming album and its organic approach to songwriting",
       "outlet": "IndulgExpress",
       "date": "2022-02-10",
@@ -169,6 +181,12 @@ window.NIKAMMA_PRESS = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSDJsdC1KUHY1UThJVXlCYUtsYm5zMVVQdkEwRXhqVTQ2TVRFbHdaUUVNbmc2YUZiNEIxNFhienhwQ1RGeW4wX2RROXdrVWhUdVFvUS1uWHZsYkNNeFVweHFqRnNxREJGYWN3TmszZWEwV04wTjRaNENLVE9PVUVTcmQ2NklvVE0yNWhNMWVwT3Y2eDZod0htMGN3VnNTQzZKSVNqSTQ0TUU3d2M?oc=5"
     },
     {
+      "title": "Begum Jaan review: Vidya Balan and her band of fiery sisters can't save this melodrama",
+      "outlet": "India Today",
+      "date": "2017-04-14",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1VJWHRQZmZXWlo0LWJlLW1KVDUwQVhpMzR5VzAteEkybS1JWWRpaFljT1VVZmdHSkVKNllfbDBfbF9WcDV5UzhHcGdiR2RZSmRlTUUxTGpyUGRsZ19GcjVFbllDanJ0Y1BrdkdOZm9hbEpIQTVSVDNzUU5FRURjU3RvcmYtOW4wX09XV1NyeExkT05Kbi15Tm9ETk5NMDRFb3dVenl0QjJzcHpjUDZkMktzX0Y1Nngw0gG-AUFVX3lxTFBQYjI4QmVlaXB4WURBR05lUi1CVkcyckhvMjluWWpPU1A0anBOU3hVMTA4c1JUMzBObEx0aWR4V2p6OEdjOEdTYm9wMDEzaW84ZUVpQm1tZnI2cmVvaXNhRkpwcWpIbUphclV2NTBWR1QxWEVuLUpIcU1hbldOSm1YNWJKQ1RsMFJDSGRKR1JVZjd1TTVDVDE2WDVranZnamF5eC1oTS1iWUZ0R1JCSWNGbXlCRlc2c2w4UWRLaEE?oc=5"
+    },
+    {
       "title": "Begum Launch Debut Album ‘Bagh’ in Delhi This Week",
       "outlet": "Rolling Stone India",
       "date": "2014-10-14",
@@ -179,6 +197,12 @@ window.NIKAMMA_PRESS = {
       "outlet": "Rolling Stone India",
       "date": "2014-08-27",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1ZWeC1uWFNaSTVvMU00SDB2SXBYbnp2VUZJVVBsbjBtY25ncE8xcFl6aUx1UUZRenltUnNJX0xHa1VxRnk0bkQ4WER0c2xIMGd1WEtyOS04c24xVVVWWkVxazZtampqWEdvOEd5UnhuOGdjbkoxOWtIeVlkUTBHeGNQdzEwVFB3WEMwV09yZFpBaHdz0gGUAUFVX3lxTFBvVlZ4LW5YU1pJNW8xTTRIMHZJcFhuenZVRklVUGxuMG1jbmdwTzFwWXppTHVRRlF6eW1Sc0lfTEdrVXFGeTRuRDhYRHRzbEgwZ3VYS3I5LThzbjFVVVZaRXFrNm1qampYR284R3lSeG44Z2NuSjE5a0h5WWRRMEd4Y1B3MTBUUHdYQzBXT3JkWkFod3M?oc=5"
+    },
+    {
+      "title": "Begum X and Samara enjoy the Ska Vengers music night at Savera in Chennai",
+      "outlet": "The Times of India",
+      "date": "2014-06-09",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQM09DN19hUDNxTzVKcHhhM0lZZm5QcHBiWXJfMloyeHoyNFB1ajhmelpPTTlDY3kzT0tWY2g4VGw3clU4T2lnSGpSQUlvanAzVXVDWVR0cnZpbjkzb2FwQlhQVWF5YUZaa042Z25RbDFpSmJyTkYtOXNvWEl4RWR4cWVMVThNeE9qVEtoek5BTXRWTnFOZ0FPOTVMdXB3Vmg4TEJzTi1Nd3ZLMmxMeTk0aTBsSFNPZVl6cVlFMGE3Ymd3Tk9lQ29TakxBVnZvOGpWcFZfdWZtbm10Vnd5X1FSMEVwbGxiWkNqcnJhNWFGSUxXM2dXaHc?oc=5"
     }
   ]
 };
