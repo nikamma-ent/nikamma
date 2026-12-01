@@ -133,6 +133,12 @@ window.NIKAMMA_PRESS = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGtXOGgzYTdEaG1zODVEaVBHdDdRa0pqU0VacVNQX1NqX2NtOWZocU5iRTk2QU44dG9vamtpX2EzS2VJMFpMSFgxOWdIbGhZbGFueVBZbWJpLXVkaHVNX0loaGFaa0xCVnk0d0c2X3JxME1fcjFlZkRNQTZ4eVRDdmpyOENIaXlSOGR3ZDRDS3JxWldFWW9odXdxdVNHNjA0OVJzWUdWZ2tvMy1rQURJTE1yc2FQUjR4MTZGU2lyRmo0Qm1MWGlz?oc=5"
     },
     {
+      "title": "Begum’s third album ‘Are You Ok?’ concocts a dreamy passage of escape from reality",
+      "outlet": "News9live",
+      "date": "2022-08-12",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2lCd3F0WlFScklma3VTOEE3WEV1YU9xcUJQZnJ2c1ZnaVFtd0dQaVduMVEzNFc0S2U0ZS1TRHJXUVpjT2JuZE5iZW41R0lGNTVWdjhlTy1ta3JsaWlVVkFwbHJEQjBQcm5abGtBRkJ3dEFUOVg4NkVxNW9EOGtsaloyVHVyd25RamgxVlNiT21Gck1uMHk0Z3J1QlZfWG41V2dkRS1TTUp6N3JvZEstZzBqd1pZVUxJOWg4MWlDNEx3VG9tZDVPTNIBzgFBVV95cUxORmUwaHkzclhRU1NsRjg4bFZpX0l4dC00RE96RUFGWjdZeFItOXFWampsTlNXSmtPbFZ4Z1pybzBJdGRmWW8ybVlnMTFYUHF0RXJTNEcxRE5HRmxScl9NWDdhNE1mTGZyQlpETXpiZHJYcjljamgxTkJTYVdGVkVVNlpOemlFRV9xRmFzTEs4NENETURTd0U4RDFhN3h1SGZ5UFV1Vl9DcWFlbVRIMnllLW1xYjFWWlhDZElTbGpVVF9wVmQtUGlTYlVxclJqdw?oc=5"
+    },
+    {
       "title": "New Delhi/Goa Trio Begum Bring Spontaneity and Sparkle on New Album ‘Are You Ok?’",
       "outlet": "Rolling Stone India",
       "date": "2022-03-14",
