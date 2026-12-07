@@ -31,6 +31,12 @@ window.NIKAMMA_PRESS = {
       "outlet": "The Indian Music Diaries",
       "date": "2025-01-17",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMHRkRTVESnEzcUtZOVpvYmxaMk4yWDRhNzVkS0otVFdFSmFRZVByLVRDSnNrVV9ra1lCY0lvLXcxMy02aXJWdGNJVC1SVDBONGZ0YzNTR2FpZ0dXM2FmZ25VVzVJR29tclduRXdVVmwxTlhLczVMVVRZVlBPUDJVUlBJXzhkS1luT1FKYU9lanFSOFJBNmJSWmxBRHBKNTYza2dKa09jdExzdksxMFRxWi1aWGFfRzI5dHB3MlJnTTdOT1I4NnZFb1BkdTFmX1RxQ3MtLUQ0YTJkN3RtZmdTWlE4c09Ldw?oc=5"
+    },
+    {
+      "title": "Greener rehabilitated Plaza Hulo inaugurated",
+      "outlet": "Metro News Central",
+      "date": "2021-10-23",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFVybjd6UmIzVVlLQkhDUmRRZFY4clFReGlDTFZoeFh6OFFFNmNjTkZuTEM5OXp2MXRkdkQxSmFyLXk0Smt0RXZTamtXTUZQWHV5X001dmV0ajR0TnZOamlKQVZXVHVRMTRKTDllaE9BNlQ0TEx1OWk5cHNrc19lQlc5ejBXa1pkZDg1UVBDWEI5X3hwWmNZVjdR?oc=5"
     }
   ],
   "shashwat-bulusu": [
