@@ -193,6 +193,18 @@ window.NIKAMMA_PRESS = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSDJsdC1KUHY1UThJVXlCYUtsYm5zMVVQdkEwRXhqVTQ2TVRFbHdaUUVNbmc2YUZiNEIxNFhienhwQ1RGeW4wX2RROXdrVWhUdVFvUS1uWHZsYkNNeFVweHFqRnNxREJGYWN3TmszZWEwV04wTjRaNENLVE9PVUVTcmQ2NklvVE0yNWhNMWVwT3Y2eDZod0htMGN3VnNTQzZKSVNqSTQ0TUU3d2M?oc=5"
     },
     {
+      "title": "Star Jalsha strengthens its 9:30 PM band with the launch of epic series ‘Aami Sirajer Begum’ on 10th December",
+      "outlet": "MediaNews4U",
+      "date": "2018-12-08",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY3NQWnJXSm9HZkY1cnlLVDk5MGhVSlJCUVctOTR3N3daTkU3aWhieEdjMGxuUFAyYzN0MnpxX29LeDdnR3F3anI5emZWbGJTdm5uMWdoZlA5SEk1TVRaWEdiMldJVjNqQUFheDJVMFZGc2JReHdULVBfaUh3bnVEdThiZFB1cW1IQ1kxLWJQQmVXTXdMckxsajU2Y2hoNjBFcEw3X3hTOUk5UGlOSnZsdUxBMW54UEVFSVF4T2J3ZUhmLTZiQ1RNSzVRWGJtQQ?oc=5"
+    },
+    {
+      "title": "Delhi Sultanate & Begum X Take Their Resistance Music to Kashmir",
+      "outlet": "The Quint",
+      "date": "2018-09-10",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDhtV2R3NUlBNHVTMHJnQW9vbjJSeV80VDBaV0h5eUROUDdKdG1MbnlHSmh3WDRVaEhGLWthdE12MllrOHA4Y2ppOUpoNEwxYXBHX1Y4WTlxc1dISFlyb2VaSm1zMk9iWVBuU1gwUmZ6bXNNTEp3MHlrcm5lblk3b0UzM1VaaXljaHV5VktqM0RZdUhHY3k3bnlBV2cweGPSAawBQVVfeXFMT3ZpNDQyRXc1WHNaSTkyT011N29oZllfT21mUlcyREt3ZWNLcFU0bTctaFNlcThpU3JZMV9RVmxfWnRxX3pRZHlsaGJwdWpSLUFzTTNqS0psNlFweUpJVnRPVS1RNXRMZDRjc1VKb0x3dklRNmVqN0ZxUG5PS2Z0UmJQaXB0SFlGTjBNZlFOY1BNcTV5MDJPN0paUk1JODRjRUZCd0lrczVXSmh1Vg?oc=5"
+    },
+    {
       "title": "Begum Jaan review: Vidya Balan and her band of fiery sisters can't save this melodrama",
       "outlet": "India Today",
       "date": "2017-04-14",
