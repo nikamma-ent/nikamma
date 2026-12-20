@@ -3,6 +3,12 @@
 window.NIKAMMA_PRESS = {
   "hulo": [
     {
+      "title": "Watch SEM RECESSO NO STF free in HD/Multi-Audio without signup — AITV HULO",
+      "outlet": "Howl.link",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFTllSR3dmWkVmWlJaZlRxT2x3SjRoa0JuTXIwXzFHZ1ozWmQzeDhSMnRnUVQ1b0pqa2V3?oc=5"
+    },
+    {
       "title": "Hulo Talks to Us About Chasing Music, Finding Community, & Building A Life Through Art",
       "outlet": "Homegrown",
       "date": "2026-08-18",
