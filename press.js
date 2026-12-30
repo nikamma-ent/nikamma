@@ -43,6 +43,12 @@ window.NIKAMMA_PRESS = {
       "outlet": "Metro News Central",
       "date": "2021-10-23",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFVybjd6UmIzVVlLQkhDUmRRZFY4clFReGlDTFZoeFh6OFFFNmNjTkZuTEM5OXp2MXRkdkQxSmFyLXk0Smt0RXZTamtXTUZQWHV5X001dmV0ajR0TnZOamlKQVZXVHVRMTRKTDllaE9BNlQ0TEx1OWk5cHNrc19lQlc5ejBXa1pkZDg1UVBDWEI5X3hwWmNZVjdR?oc=5"
+    },
+    {
+      "title": "Hulo",
+      "outlet": "YouTube",
+      "date": "2014-09-26",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzMGo2RTg2cHhpcHpQVjBzdllVdHh1UTNkYWF0dWVnYzUxS3M4Vmp3YU1JQ3d5STRaWm9acWlOeVZHTVFHWEdTQU50U0ZmeDg4?oc=5"
     }
   ],
   "shashwat-bulusu": [
